@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dikshitha Jella | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="brand">Dikshitha<span>.</span></div>
+
+    <input type="checkbox" id="menuToggle" />
+    <label for="menuToggle" class="hamburger" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </label>
+
+    <div class="navlinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a class="mini-btn" href="assets/resume.pdf" download>Resume</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="hero-left">
+      <p class="badge">B.Tech CSE (AI) • CGPA 8.6</p>
+      <h1>Hi, I’m <span>Dikshitha Jella</span> 👋</h1>
+      <p class="subtitle">
+        Machine Learning & NLP Developer • Full-Stack (MEAN) • Java + Python
+      </p>
+
+      <div class="hero-btns">
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn ghost" href="assets/resume.pdf" download>Download Resume</a>
+      </div>
+
+      <div class="social">
+        <a target="_blank" href="https://github.com/dikshitha-jella">GitHub</a>
+        <a target="_blank" href="https://linkedin.com/in/dikshitha-jella">LinkedIn</a>
+        <a href="mailto:22eg106b43@anurag.edu.in">Email</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="glass-card">
+        <h3>Quick Highlights</h3>
+        <ul>
+          <li>✅ Fake Job Detection — <b>96% accuracy (SVM)</b></li>
+          <li>✅ Streamlit / Flask Deployments</li>
+          <li>✅ MEAN Stack Grocery Store Platform</li>
+          <li>✅ 160+ LeetCode problems</li>
+          <li>✅ CCNA + Cybersecurity Certifications</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About</h2>
+    <p class="desc">
+      I am a Computer Science (AI) student passionate about building intelligent systems using
+      Machine Learning and NLP, and developing scalable web applications using full-stack technologies.
+      I enjoy solving DSA problems in Java/Python and building real-world projects with clean UI and strong backend logic.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Languages</h3>
+        <p>Python, Java, JavaScript, HTML, CSS</p>
+      </div>
+      <div class="card">
+        <h3>ML / NLP</h3>
+        <p>TF-IDF, SVM, Logistic Regression, Random Forest, XGBoost</p>
+      </div>
+      <div class="card">
+        <h3>Full Stack</h3>
+        <p>MongoDB, Express.js, Angular, Node.js, REST APIs</p>
+      </div>
+      <div class="card">
+        <h3>Tools</h3>
+        <p>Git, VS Code, Streamlit</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section">
+    <h2>Achievements</h2>
+
+    <div class="achievements-grid">
+      <div class="ach-card">
+        <h3>PwC Cyber Risk & Regulatory Launchpad Program</h3>
+        <p>Certificate of Completion • July 2025</p>
+      </div>
+
+      <div class="ach-card">
+        <h3>160+ LeetCode Problems Solved</h3>
+        <p>Solved 160+ DSA problems in Java and Python.</p>
+      </div>
+
+      <div class="ach-card">
+        <h3>Tejas Expo 2K25</h3>
+        <p>Tech project exhibitor.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+      <!-- Fake Job Detection -->
+      <article class="p-card">
+        <div class="p-body">
+          <h3>Fake Job Posting Detection (96% Accuracy)</h3>
+
+          <div class="p-gallery">
+            <img class="zoom-img" src="assets/fake job int1.jpg" alt="Fake Job UI 1" onerror="this.style.display='none'">
+            <img class="zoom-img" src="assets/fake job int2.jpg" alt="Fake Job UI 2" onerror="this.style.display='none'">
+            <img class="zoom-img" src="assets/fake job int3.jpg" alt="Fake Job UI 3" onerror="this.style.display='none'">
+          </div>
+
+          <p>
+            Developed a Fake Job Posting Detection system using Machine Learning and NLP to identify fraudulent job ads.
+            Performed text cleaning and transformed text into numerical features using <b>TF-IDF</b>.
+            Compared multiple classifiers (Naive Bayes, Logistic Regression, Random Forest, SVM) and achieved
+            <b>96% accuracy</b> with SVM. Built a simple web interface for real-time prediction.
+          </p>
+
+          <div class="chips">
+            <span>Python</span><span>NLP</span><span>TF-IDF</span><span>SVM</span><span>Deployment</span>
+          </div>
+
+          <div class="p-links">
+            <a href="https://colab.research.google.com/drive/1-1K_VmxoM6wE5dxI59HowzfiELQE1XIS?usp=sharing" target="_blank">
+              📂 View Source Code
+            </a>
+            <a href="https://fake-job-post-detection-3.onrender.com" target="_blank">
+              🌐 Live App
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Movie Recommendation -->
+      <article class="p-card">
+        <div class="p-body">
+          <h3>Movie Recommendation System (Hybrid Filtering)</h3>
+
+          <div class="p-gallery two">
+            <img class="zoom-img" src="assets/movie1.png" alt="Movie UI 1" onerror="this.style.display='none'">
+            <img class="zoom-img" src="assets/movie2.png" alt="Movie UI 2" onerror="this.style.display='none'">
+          </div>
+
+          <p>
+            Built a Movie Recommendation System using a hybrid approach (content-based + collaborative filtering).
+            Extracted features from movie metadata (genres, overview, keywords) using <b>TF-IDF</b> and computed
+            similarity using <b>Cosine Similarity</b>. Returned top-N relevant movies and improved results by combining
+            multiple similarity signals. Displayed recommendations in an interactive UI.
+          </p>
+
+          <div class="chips">
+            <span>Python</span><span>TF-IDF</span><span>Cosine Similarity</span><span>Hybrid</span>
+          </div>
+
+          <div class="p-links">
+            <a href="https://github.com/dikshitha-jella/movierecommendersystem.git" target="_blank">
+              💻 GitHub Repo
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Grocery Store (MEAN) -->
+      <article class="p-card">
+        <div class="p-body">
+          <h3>Grocery Store Website (MEAN Stack)</h3>
+
+          <p>
+            Developed a full-stack Grocery Delivery platform using the MEAN stack to simulate an e-commerce workflow.
+            Implemented user authentication, product listing, cart management, order placement, and admin dashboard.
+            Built secure REST APIs using Node.js + Express and connected them to MongoDB for CRUD operations.
+            Designed a responsive Angular frontend with smooth user flow from browsing to checkout.
+          </p>
+
+          <div class="chips">
+            <span>MongoDB</span><span>Express</span><span>Angular</span><span>Node.js</span><span>REST API</span>
+          </div>
+
+          <!-- Click to open video modal -->
+          <video class="demo-video zoom-video" controls playsinline preload="metadata">
+            <source src="./assets/grocery-demo.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+
+          <div class="p-links">
+            <a href="https://github.com/dikshitha-jella/mean.git" target="_blank">
+              💻 GitHub Repo
+            </a>
+          </div>
+
+          <p class="small-note">
+            If video doesn't play, convert it to <b>H.264 MP4</b> and keep the name <b>grocery-demo.mp4</b>.
+          </p>
+        </div>
+      </article>
+
+      <!-- Communication Enhancer -->
+      <article class="p-card">
+        <div class="p-body">
+          <h3>Communication Enhancer (ChatGPT API) <span class="status">In Progress</span></h3>
+
+          <p>
+            Designed and conceptualized an AI-powered interview preparation assistant that simulates real-world
+            technical and HR interview environments. The system integrates a Large Language Model (LLM) API to
+            generate context-aware questions across domains such as DSA, Machine Learning, System Design,
+            and Behavioral interviews. It captures user responses and evaluates them using prompt-based scoring logic,
+            analyzing clarity, correctness, and technical depth. Based on performance, it provides structured feedback,
+            improvement tips, sample ideal answers, and adaptive follow-up questions with varying difficulty to improve
+            communication skills, technical articulation, and interview confidence.
+          </p>
+
+          <div class="chips">
+            <span>LLM</span><span>Prompting</span><span>API Integration</span><span>Interview Prep</span>
+          </div>
+
+          <div class="p-links">
+            <span class="note">🛠 Code & demo will be added soon.</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Get In Touch</h2>
+
+    <div class="contact">
+      <div class="contact-card">
+        <h3>Contact Information</h3>
+        <p><strong>Email:</strong> 22eg106b43@anurag.edu.in</p>
+        <p><strong>Location:</strong> Hyderabad, India</p>
+      </div>
+
+      <form class="form" id="contactForm">
+        <h3>Send Me a Message</h3>
+
+        <input id="name" type="text" placeholder="Your Name" required />
+        <input id="email" type="email" placeholder="Your Email" required />
+        <textarea id="msg" rows="5" placeholder="Your Message" required></textarea>
+
+        <button class="btn" type="submit">Send Message</button>
+        <p id="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Dikshitha Jella • Built with HTML, CSS & JS</p>
+  </footer>
+
+  <!-- IMAGE MODAL -->
+  <div id="imgModal" class="img-modal" aria-hidden="true">
+    <div class="img-modal-content">
+      <button class="img-close" id="imgClose" aria-label="Close">✕</button>
+      <img id="imgModalSrc" src="" alt="Preview">
+    </div>
+  </div>
+
+  <!-- VIDEO MODAL -->
+  <div id="videoModal" class="video-modal" aria-hidden="true">
+    <div class="video-modal-content">
+      <button class="video-close" id="videoClose" aria-label="Close">✕</button>
+      <video id="videoModalPlayer" controls playsinline preload="metadata">
+        <source id="videoModalSrc" src="" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
